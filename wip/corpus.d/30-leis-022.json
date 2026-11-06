@@ -1,0 +1,390 @@
+{
+ "country": {
+  "code": "BR-MG-CORONEL-FABRICIANO",
+  "name": "Coronel Fabriciano",
+  "slug": "brazil-coronel-fabriciano-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Coronel Fabriciano (SAPL)",
+   "email": "sapl@coronelfabriciano.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Coronel Fabriciano, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.coronelfabriciano.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Coronel Fabriciano, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Coronel Fabriciano, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.coronelfabriciano.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "6 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2014-03874": {
+   "label": "Lei nº 3.874, de 28 de fevereiro de 2014",
+   "title": "(Altera a Lei Municipal nº 3.804, de 31 de julho de 2013).",
+   "kind": "law",
+   "enacted": "2014-02-28",
+   "published": null,
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/1961",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-03873": {
+   "label": "Lei nº 3.873, de 7 de fevereiro de 2014",
+   "title": "Autoriza a repassar subvenção à entidade que menciona e dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-02-07",
+   "published": null,
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/1960",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-03868": {
+   "label": "Lei nº 3.868, de 13 de janeiro de 2014",
+   "title": "Declara de Utilidade Pública a Associação Comunitária Rainha dos Anjos da Diocese de Itabira-Coronel Fabriciano.",
+   "kind": "law",
+   "enacted": "2014-01-13",
+   "published": null,
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/1955",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-03867": {
+   "label": "Lei nº 3.867, de 13 de janeiro de 2014",
+   "title": "Dispõe sobre autorização para implantação o Programa Quero-verde de Educação Ambiental",
+   "kind": "law",
+   "enacted": "2014-01-13",
+   "published": null,
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/1954",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-03865": {
+   "label": "Lei nº 3.865, de 13 de janeiro de 2014",
+   "title": "Dispõe sobre denominação de estabelecimento, instituição, logradouro e próprio público do Município de Coronel Fabriciano outras providências.",
+   "kind": "law",
+   "enacted": "2014-01-13",
+   "published": null,
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/1952",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-03864": {
+   "label": "Lei nº 3.864, de 13 de janeiro de 2014",
+   "title": "Estabelece o Dia do Transportador Escolar no município de Coronel Fabriciano, a ser comemorado anualmente no dia 1° de julho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-01-13",
+   "published": null,
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/1951",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2014-03874",
+   "short": "Lei 3874/2014",
+   "title": "Lei nº 3.874, de 28 de fevereiro de 2014",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/1961",
+   "first_law": "lei-2014-03874",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-02-28",
+     "source_url": "https://sapl.coronelfabriciano.mg.leg.br/media/sapl/public/normajuridica/2014/1961/lei_3874_2014_-_altera_a_lei_municipal_no_3.804_de_31_de_julho_de_2013..pdf",
+     "sha256": "9fb3f1b9141685a14ef5bf842617f3ac65de8821bc57399d13e6906b36502ad5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.874, DE 28 DE FEVEREIRO DE 2014.\nAltera a Lei Municipal nº 3.804, de 31 de julho de 2013, que dispõe sobre as diretrizes para a elaboração da proposta orçamentária para o exercício de 2014.\nO Povo do Município de Coronel Fabriciano, por seus representantes na Câmara Municipal, APROVA, e eu, Prefeita Municipal SANCIONO a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. O inciso IV do art. 3º da Lei Municipal nº 3.804, de 31 de julho de 2013, passa a viger acrescido da seguinte diretriz:\nIV. Políticas de Saúde:\n(...) 37 - Viabilizar a habilitação do município na Gestão Plena do Sistema Municipal, assumindo o compromisso de garantir assistência integral, tanto ambulatorial quanto hospitalar de sua população, recebendo para tanto, recursos financeiros do Piso de Atenção Básica - PAB e da Assistência de Média e Alta Complexidade, calculada pela resolutiva e pela série histórica dos pagamentos efetuados pelo Ministério da Saúde aos serviços de saúde do Município, sejam públicos ou privados.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Revogam-se as disposições em contrário.\nCoronel Fabriciano, 28 de fevereiro de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.874, de 28 de fevereiro de 2014; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-03873",
+   "short": "Lei 3873/2014",
+   "title": "Lei nº 3.873, de 7 de fevereiro de 2014",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/1960",
+   "first_law": "lei-2014-03873",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-02-07",
+     "source_url": "https://sapl.coronelfabriciano.mg.leg.br/media/sapl/public/normajuridica/2014/1960/lei_3873_2014_-_autoriza_a_repassar_subvencao_a_entidade_que_menciona_e_da_outras_providencias..pdf",
+     "sha256": "72bc1f6d83a711e052adeeb0f5d5006a811b3fbe4afeed5be5411f50d9958ea2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 3.873, DE 07 DE FEVEREIRO DE 2014.\nAutoriza a repassar subvenção à entidade que menciona e dá outras providências.\nO Povo de Coronel Fabriciano, por seus representantes na Câmara Municipal de Coronel Fabriciano, APROVA e eu, Prefeita Municipal, SANCIONO a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Poder Executivo Municipal autorizado a conceder subvenção à Associação dos Marujos de São José dos Cocais no valor de R$ 2.000,00 (dois mil reais), para o custeio de despesas relativas às suas atividades.\nParágrafo único. A concessão de subvenção de que trata o caput será feita em parcela única, no mês de fevereiro de 2014.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A Associação dos Marujos de São José dos Cocais deverá prestar contas 30 (trinta) dias após o recebimento dos recursos, devendo constar das mesmas os recibos, notas fiscais e outros documentos que se fizerem necessários.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Para fins de recebimento da subvenção de que trata esta lei, será celebrado convênio onde constarão as responsabilidades do Município e da Associação dos Marujos de São José dos Cocais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. As despesas decorrentes desta Lei correrão à conta da seguinte dotação orçamentária, constante do orçamento municipal de 2013: 020302 23 0695 0023 2521 4450 41 00 ficha 1723\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Revogam-se as disposições em contrário, retroagindo seus efeitos a 01 de dezembro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.873, de 7 de fevereiro de 2014; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-03868",
+   "short": "Lei 3868/2014",
+   "title": "Lei nº 3.868, de 13 de janeiro de 2014",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/1955",
+   "first_law": "lei-2014-03868",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-01-13",
+     "source_url": "https://sapl.coronelfabriciano.mg.leg.br/media/sapl/public/normajuridica/2014/1955/lei_3868_2014_-_declara_de_utilidade_publica_a_associacao_comunitaria_rainha_dos_anjos_da_diocese_de_itabira-coronel_fabriciano..pdf",
+     "sha256": "c4ce958e954864c2462e8b663b60d7c61e6ba0edda0dedcc3fd4a5cc77ca112b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.868, DE 13 DE JANEIRO DE 2014.\nDeclara de Utilidade Pública a Associação Comunitá-ria Rainha dos Anjos da Diocese de Itabira/Coronel Fabriciano.\nA Câmara Municipal de Coronel Fabriciano APROVA e eu, Prefeita Mu-nicipal, SANCIONO a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica declarada de Utilidade Pública Associação Comunitária Rainha dos Anjos da Diocese de Itabira, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Revogam-se as disposições em contrário.\nCoronel Fabriciano, 13 de janeiro de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.868, de 13 de janeiro de 2014; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-03867",
+   "short": "Lei 3867/2014",
+   "title": "Lei nº 3.867, de 13 de janeiro de 2014",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/1954",
+   "first_law": "lei-2014-03867",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-01-13",
+     "source_url": "https://sapl.coronelfabriciano.mg.leg.br/media/sapl/public/normajuridica/2014/1954/lei_3867_2014_-_dispoe_sobre_autorizacao_para_implantacao_o_programa_quero-verde_de_educacao_ambiental.pdf",
+     "sha256": "6b6b73c3beccc80b5409babb5df2d89a0cbac7c636beac79dc39e76c34de0691",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.867, DE 13 DE JANEIRO DE 2014.\nDISPÕE SOBRE AUTORIZAÇÃO PARA IMPLANTA-ÇÃO DO PROGRAMA QUERO-VERDE DE EDUCAÇÃO AMBIENTAL NO ÂMBITO DAS ESCOLAS MUNICIPAIS DO MUNICÍPIO DE CORONEL FABRICIANO E DÁ OU-TRAS PROVIDÊNCIAS.\nA Câmara Municipal de Coronel Fabriciano, APROVA, e eu, Prefeita Munici-pal, SANCIONO a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Programa Quero-Verde de Educação Ambiental nas Escolas Muni-cipais em Coronel Fabriciano, tem como objetivo principal:\nI - Planejar a Agenda Ambiental do Programa Quero-Verde anualmente, envolvendo as atividades relativas à mobilização pelo Dia Mun-dial do Meio Ambiente (05 de junho), as atividades do Dia Municipal de Limpeza de Praças, Lagos e ainda o Encontro Municipal de Educação Ambiental (EMEA);\nII - Manter a formação continuada de Professores Multiplicadores das escolas da Rede, através dos encontros do GEA (Grupo de Educadores Ambientais);\nIII - Acompanhar a coleta seletiva de resíduos nas escolas;\nIV - Assessorar as escolas em suas atividades e projetos de Educação Ambi-ental em andamento;\nV- Estimular as escolas à participação nas atividades de EA organizadas pelo Programa Quero-Verde, assim como à elaboração e ao desenvolvimento de novas atividades em EA, de forma interdisciplinar;\nVI - Divulgar e apresentar às direções e aos professores das escolas munici-pais as Propostas de EA para a Rede Municipal de Ensino, ressaltando a importân-cia desse projeto elaborado a partir da realidade local;\nVII - Manter as reuniões do Grupo de Trabalho para dar continuidade aos es-tudos de EA na Rede e às publicações;\nVIII - Realizar levantamento das atividades realizadas pelas escolas e pela assessoria anualmente;\nIX - Realizar o Encontro Municipal de Educação Ambiental (EMEA), evento onde os trabalhos de EA são apresentados pelos professores das diferentes escolas municipais;\nX - Diagnosticar o andamento das atividades do Programa na Rede, bem co-mo traçar metas e objetivos para o próximo ano;\nXI - Planejar oficinas e cursos a serem oferecidos nas escolas.\nXII - Desenvolver as atividades previstas na Agenda Ambiental para cada ano;\nXIII - Divulgar as atividades do Programa Quero-Verde, procurando estimular a participação da comunidade escolar e local;\nXIV - Buscar parcerias e sugestões para as atividades do Programa Quero-Verde, mantendo-se em constante processo de avaliação, através da análise da par-ticipação nas atividades sugeridas, bem como das novas atividades e projetos surgi-dos nas escolas;\nXV - Oportunizar às escolas os projetos existentes no Programa, através das reuniões com os gestores e professores, visando especificar o objetivo de cada pro-jeto e suas pertinentes atividades;\nXVI - Contribuir, através dos projetos, com suporte pedagógico, logístico, polí-tico, cultural, social e ambiental, de acordo com a realidade de cada escola.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para os fins desta Lei e sua implantação, considera-se:\nI - DMLPL - A mobilização intitulada \"Dia Municipal de Limpeza de Praças e Lagos\" (DMLPL) prevê a realização de atividades de EA nas diferentes esco-las municipais, iniciando com um grande mutirão de limpeza nas praças, lagos en-volvendo a participação de professores e alunos das escolas municipais, sendo que a cada ano, essa atividade vai tomar um caráter diferenciado, adaptando-se às su-gestões das escolas e às possibilidades da Rede, acontecendo visitas de alunos de uma escola a outra, cabendo à anfitriã mostrar a realidade do entorno da escola, bem como a troca de experiências e o intercâmbio de presentes confeccionados pe-los alunos a partir de material reciclado.\nII - EMEA - Ao final do ano letivo é realizado o Encontro Municipal de Educa-ção Ambiental (EMEA), que será promovido por uma Assessoria de Educação Am-biental com o apoio da Prefeitura, tendo esse encontro como objetivo apresentar os trabalhos do EA desenvolvidos pelas diferentes escolas previamente inscritas e que receberam suporte técnico e pedagógico para elaborar suas apresentações, bem como realizar reflexões e debates a cerca dos temas da atualidade, solicitados pelas escolas.\nIII - Formação continuada dos professores multiplicadores - Essa formação será feita através das reuniões com o Grupo de Educadores Ambientais, onde esses Educadores receberão assessoria, para que possam desenvolver atividades de sensibilização, métodos e práticas em EA, e os demais professores da Rede recebe-rão formação através de palestras com profissionais da área, como no Encontro Mu-nicipal de Educação Ambiental, e durante as assessorias nas escolas, cabendo também ao Programa disponibilizar publicações na área do EA para as bibliotecas das escolas, para que sirvam de suporte aos professores interessados em aprofun-darem a teoria e a prática pedagógica em EA.\nIV - Patrulha Ambiental Escolar - A Patrulha acontecerá durante o ano letivo, com diferentes enfoques ambientais, culturais, econômicos e sociais, sendo que o público alvo desse projeto serão os alunos das escolas municipais, visando estimular a pesquisa e o estudo dos meios, através de saídas de campo, palestras, vídeos, atividades de integração e troca de experiências, oportunizando atividades com pro-fissionais qualificados, de acordo com o enfoque da Patrulha.\nV - Horta Escolar - O projeto horta escolar terá como eixo norteador das me-todologias utilizadas a sensibilização das crianças sobre o impacto que suas ações causam ao meio ambiente, estimulando novos hábitos e atitudes, para que através de ações práticas ocorram mudanças de comportamento, assim é que o cultivo de hortas escolares poderá ser um valioso instrumento educativo, pois propiciará o con-tato com a terra no preparo dos canteiros e a descoberta de inúmeras formas de vi-da que ali existem e convivem.\nVI - Lixo Eletrônico - O projeto tem como objetivo dar um destino correto aos resíduos eletrônicos, transformando-os em arte, reutilizando-os para montar algumas máquinas que possam ser doadas para a escola, a fim de disponibilizar o acesso à internet para a comunidade escolar, além de descartar em local adequado o restante dos resíduos.\nVII - Agenda 21 Escolar - O projeto tem como premissa básica incentivar as ações entre o Programa e a comunidade escolar, proporcionando aos seus compo-nentes a compreensão da realidade como forma de entender a relação humana en-tre si, com o ambiente natural e modificado, fomentando a criatividade e valorizando sua colaboração na organização da escola, propondo mostrar que por meio da edu-cação ambiental existem realmente transformações ao expor \"novas\" maneiras de se relacionar com o mundo em sua totalidade e complexidade, respeitando as diversas formas de vida e cultivando novos valores.\nVIII - Brinquedoteca - Ludicidade e Educação Ambiental - Assessorar as es-colas através de ações que remetam à particularidade de cada uma, focando na in-terdisciplinaridade e rompendo, assim, com a tendência fragmentadora e desarticu-lada do processo de aprendizagem, criando um espaço com o suporte necessário para disponibilizar os materiais desejados.\nIX - Ônibus Laboratório Móvel - O projeto pretende dar uma contribuição fun-damental à implementação de iniciativas que visem à formação de um espaço capaz de promover a efetivação de propostas curriculares diferenciadas e, assim, contribuir para um processo de aprendizagem que é pensado/vivido no âmbito individual e co-letivo da comunidade escolar, consistindo em uma ferramenta pedagógica, visando contribuir significativamente para ações que incluam a manipulação de material con-creto, o estímulo do interesse por questões ambientais, mudanças comportamentais no ambiente escolar e o envolvimento ativo dos educadores, além de possibilitar a interação do educador com o educando em espaços de compartilhamento de sabe-res e experiências.\nX - Assessoria de Educação Ambiental - O projeto pretende assessorar as escolas através de ações que remetam à particularidade de cada uma, focando na interdisciplinaridade e rompendo assim com a tendência fragmentadora e desarticu-lada do processo de aprendizagem, através de visitas, as quais servem também pa-ra avaliação do projeto, palestras também com o pessoal encarregado da limpeza das escolas, oficinas, teatros e saídas de campo, bem como o atendimento aos pro-fessores e aos alunos que buscam suporte e consultoria com a Assessoria e com a equipe conveniada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A implantação do Programa a que se refere o artigo anterior será pau-tada pelos requisitos seguintes:\nI - Estimular a ampliação da percepção ambiental de professores, alunos e comunidades envolvidas, nas escolas da Rede Municipal de Ensino, suscitando assim novas atitudes e mudanças comportamentais, com vistas ao respeito, preser-vação e melhoria do meio ambiente, em todos os seus aspectos, construindo com a comunidade escolar uma Educação Ambiental em prol da sustentabilidade do muni-cípio.\nII - Agenda Ambiental do Programa Quero-Verde será elaborada juntamente com os representantes das escolas, contemplando: reunião de planejamento entre a Coordenação do Programa Quero-Verde com os representantes das escolas e dos apoiadores; as atividades referentes às comemorações do Dia Mundial do Meio Am-biente e do Dia Municipal de Limpeza de Praças e Lagos, e a programação do En-contro Municipal de Educação Ambiental (EMEA), e as demais atividades que surgi-rem ao longo do ano letivo serão acrescentadas a essa agenda e divulgadas para todas as escolas.\nIII - Grupo de trabalho - formado por Professores envolvidos e dispostos a es-tudarem teorias e organizá-las, adequando-as ao trabalho desenvolvido na Rede pelo Programa e produzindo, ao longo dos estudos, textos para publicações e divul-gação nas escolas municipais, das atividades realizadas e fomentando o surgimento de novos trabalhos, abordando ações básicas para a EA, objetivando a divulgação dos resultados conseguidos através do Programa Quero-Verde, bem como o estímu-lo aos participantes e a sensibilização da comunidade para a importância da melho-ria e preservação ambiental.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Esta Lei será regulamentada pelo Chefe do Executivo no prazo de 60 (sessenta) dias.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. As despesas decorrentes desta lei correrão por conta de dotação or-çamentária própria do orçamento vigente.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Revogam-se as disposições em contrário.\nCoronel Fabriciano, 13 de janeiro de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.867, de 13 de janeiro de 2014; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-03865",
+   "short": "Lei 3865/2014",
+   "title": "Lei nº 3.865, de 13 de janeiro de 2014",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/1952",
+   "first_law": "lei-2014-03865",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-01-13",
+     "source_url": "https://sapl.coronelfabriciano.mg.leg.br/media/sapl/public/normajuridica/2014/1952/lei_3865_2014_-_dispoe_sobre_criterios_logradouro_publico.pdf",
+     "sha256": "e08cf694ae28560063f344419e8594b093c63e30bbb1a7ae2ef408103a2443a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.865, DE 13 DE JANEIRO DE 2014.\nDispõe sobre a denominação de estabelecimento, institui-ção, logradouro e próprio público do Município de Coronel Fabriciano e dá outras providências.\nA Câmara Municipal de Coronel Fabriciano, APROVA e eu, Prefeita Municipal, APROVA, e eu, Prefeita Municipal, SANCIONO a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. A denominação de estabelecimento, instituição, logradou-ro ou próprio público do Município de Coronel Fabriciano será atribuída por lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A escolha da denominação de que trata esta Lei sempre re-cairá em nome de pessoa falecida que se tenha destacado por suas notórias qualidades e por relevantes serviços prestados à coletividade.\n§ 1º - Será observada a correlação entre a destinação do estabele-cimento, da instituição ou do próprio público, ou a localização do logradou-ro, que se pretende denominar e a área em que se tenha destacado o home-nageado.\n§ 2º - A escolha de que trata o caput deste artigo só poderá recair em nome de pessoa estrangeira em caso de vínculo ou de identidade do ho-menageado com o bem público a nomear.\n§ 3º - O Poder Executivo divulgará, em estabelecimento, instituição ou próprio público que tenha nome de pessoa, informações sobre o homena-geado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. A denominação de que trata esta Lei não poderá recair em nome de pessoas que tenham praticado ou sido historicamente consideradas como participantes de atos de lesa-humanidade, tortura ou violação de direi-tos humanos, notadamente durante o período da ditadura militar.\n§ 1° - O Poder Executivo constituirá grupo de trabalho que terá o prazo de 01 (um) ano, a partir da vigência desta lei, para promover a alteração da denominação de estabelecimento, instituição, logradouro ou próprio públi-co, bem como para promover a retirada de placas, nos casos que se enqua-drem nos critérios do caput.\n§ 2° - Antes da alteração prevista no parágrafo anterior, observada a relevância da proposta, o Poder Legislativo poderá realizar plebiscito para consultar a população interessada, na forma prevista na Lei Orgânica Munici-pal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Evitará, tanto quanto possível, a existência de mais de um estabelecimento, instituição, logradouro ou próprio público no Município com igual denominação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. O Poder Executivo regulamentará esta Lei no prazo de 60 (sessenta) dias.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Esta lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Revogam-se as disposições em contrário.\nCoronel Fabriciano, 13 de janeiro de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.865, de 13 de janeiro de 2014; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-03864",
+   "short": "Lei 3864/2014",
+   "title": "Lei nº 3.864, de 13 de janeiro de 2014",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/1951",
+   "first_law": "lei-2014-03864",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-01-13",
+     "source_url": "https://sapl.coronelfabriciano.mg.leg.br/media/sapl/public/normajuridica/2014/1951/lei_3864_2014_-_estabelece__dia_transportador_escolar_no_municipio_de_coronel_fabriciano_a_ser_comemorado_anualmente_no_dia_1_de_julho_outras_providencias..pdf",
+     "sha256": "d24940f2fdca27edff321cf197a8f9cef743ca6d380368b09b9bb9c8751911f9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.864, DE 13 DE JANEIRO DE 2014.\nEstabelece o Dia do Transportador Escolar no município de Coronel Fabriciano, a ser comemorado anualmente no dia 1º de julho, e dá outras providências.\nA Câmara Municipal de Coronel Fabriciano, APROVA, e eu, Prefeita Mu-nicipal, SANCIONO a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica estabelecido o dia do Transportador Escolar, a ser comemo-rado anualmente no dia 1º de julho, ficando a cargo do poder executivo através da gerência de transporte público e através de convênio com DER elaborar palestra educativas sobre o transporte escolar e as leis de transito e dá outras providências.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Revogam-se as disposições em contrário.\nCoronel Fabriciano, 13 de janeiro de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.864, de 13 de janeiro de 2014; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
