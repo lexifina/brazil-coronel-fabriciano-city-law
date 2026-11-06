@@ -1,0 +1,405 @@
+{
+ "country": {
+  "code": "BR-MG-CORONEL-FABRICIANO",
+  "name": "Coronel Fabriciano",
+  "slug": "brazil-coronel-fabriciano-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Coronel Fabriciano (SAPL)",
+   "email": "sapl@coronelfabriciano.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Coronel Fabriciano, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.coronelfabriciano.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Coronel Fabriciano, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Coronel Fabriciano, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.coronelfabriciano.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "6 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2012-03701": {
+   "label": "Lei nº 3.701, de 9 de março de 2012",
+   "title": "Declara de Utilidade Pública a Associação Beneficente Obra de Amor, no município de Coronel Fabriciano.",
+   "kind": "law",
+   "enacted": "2012-03-09",
+   "published": null,
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/2286",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2012-03700": {
+   "label": "Lei nº 3.700, de 9 de março de 2012",
+   "title": "Declara de Utilidade Pública a Casa de Apoio e Recuperação Desafio Jovem Casa do Oleiro no Município de Coronel Fabriciano.",
+   "kind": "law",
+   "enacted": "2012-03-09",
+   "published": null,
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/2285",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2012-03699": {
+   "label": "Lei nº 3.699, de 2 de fevereiro de 2012",
+   "title": "AUTORIZA CRIAÇÃO DE CARGO DE GERENTE DE SEGURANÇA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2012-02-02",
+   "published": null,
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/2284",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2012-03697": {
+   "label": "Lei nº 3.697, de 2 de fevereiro de 2012",
+   "title": "AUTORIZA O MUNICÍPIO DE CORONEL FABRICIANO A CONTRIBUIR FINANCEIRAMENTE COM SOCIAL FUTEBOL CLUBE E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2012-02-02",
+   "published": null,
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/2282",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2012-03696": {
+   "label": "Lei nº 3.696, de 2 de fevereiro de 2012",
+   "title": "AUTORIZA O MUNICÍPIO DE CORONEL FABRICIANO A CONTRATAR COM O BANCO DE DESENVOLVIMENTO DE MINAS GERAIS S/A - BDMG, OPERAÇÕES DE CRÉDITO COM OUTORGA DE GARANTIA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2012-02-02",
+   "published": null,
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/2281",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2011-03694": {
+   "label": "Lei nº 3.694, de 21 de dezembro de 2011",
+   "title": "Autoriza o Poder Executivo Municipal a incluir no objeto dos contratos de instalação e manutenção de radares, dispositivo LED, e dá outras providência.",
+   "kind": "law",
+   "enacted": "2011-12-21",
+   "published": null,
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/2414",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2012-03701",
+   "short": "Lei 3701/2012",
+   "title": "Lei nº 3.701, de 9 de março de 2012",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/2286",
+   "first_law": "lei-2012-03701",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2012-03-09",
+     "source_url": "https://sapl.coronelfabriciano.mg.leg.br/media/sapl/public/normajuridica/2012/2286/lei_3.701_-_utilidade_publica_obra_de_amr_-_adriano.pdf",
+     "sha256": "7ae5a13256135184c3fa2281f6030cf93feb51d66f150b0c6afdb69430e31489",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 3.701, DE 09 DE MARÇO DE 2012 \"Declara de Utilidade Pública a Associação Beneficente Obra de Amor, no município de Coronel Fabriciano.\"\nA Câmara Municipal de Coronel Fabriciano, APROVA, e eu, Prefeito Municipal SANCIONO a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica declarada de Utilidade Pública a Associação Beneficente Obra de Amor, entidade civil sem fins lucrativos, com sede na Rua Jacaraípe, nº. 567, Bairro Giovannini, Coronel Fabriciano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Revogam-se as disposições em contrário.\nCoronel Fabriciano, 09 de março de 2012.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.701, de 9 de março de 2012; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2012-03700",
+   "short": "Lei 3700/2012",
+   "title": "Lei nº 3.700, de 9 de março de 2012",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/2285",
+   "first_law": "lei-2012-03700",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2012-03-09",
+     "source_url": "https://sapl.coronelfabriciano.mg.leg.br/media/sapl/public/normajuridica/2012/2285/lei_3.700_-_utilidade_publica_casa_de_apoio_e_recup_desa_fio_jovem_casa_do_oleiro-adriano.pdf",
+     "sha256": "f7d2545064f9344e734559eb2b3271e921b09b62ea29dc12704bf5402eb6025b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 3.700, DE 09 DE MARÇO DE 2012 \"Declara de Utilidade Pública a Casa de Apoio e Recuperação Desafio Jovem Casa do Oleiro no Município de Coronel Fabriciano\".\nA Câmara Municipal de Coronel Fabriciano, APROVA, e eu Prefeito Municipal, SANCIONO a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica declarada de Utilidade Pública a Casa de Apoio e Recuperação Desafio Jovem Casa do Oleiro, entidade civil sem fins lucrativos, com sede à Rua Padre Américo Magalhães, n° 2.432, Bairro Manoel Maia, Coronel Fabriciano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Revogam-se as disposições em contrário.\nCoronel Fabriciano, 09 de março de 2012.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.700, de 9 de março de 2012; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2012-03699",
+   "short": "Lei 3699/2012",
+   "title": "Lei nº 3.699, de 2 de fevereiro de 2012",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/2284",
+   "first_law": "lei-2012-03699",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2012-02-02",
+     "source_url": "https://sapl.coronelfabriciano.mg.leg.br/media/sapl/public/normajuridica/2012/2284/lei_3.699_-_cria_cargo_de_gerente_de_seguranca.pdf",
+     "sha256": "ee6d798d130c7943a9f6fb32cea1a6af651d2b99f512d62ef21a9ea8b09d7571",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 3.699, DE 02 DE FEVEREIRO DE 2012.\nAUTORIZA CRIAÇÃO DE CARGO DE GERENTE DE SEGURANÇA E DÁ OUTRAS PROVIDÊN-CIAS.\nO Povo de Coronel Fabriciano, por seus representantes na Câmara Muni-cipal de Coronel Fabriciano, APROVA e eu, Prefeito Municipal, SANCIONO a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica criado o cargo em comissão, de livre nomeação e exoneração de Gerente de Segurança, vinculado ao Gabinete do Prefeito.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As atribuições do Gerente de Segurança são:\nI - desenvolver ações de apoio direto e imediato ao Prefeito e Vice-Prefeito, de acordo com as necessidades de natureza protocolar, institucional e demais assuntos rela-cionados à segurança pessoal das autoridades aqui mencionadas;\nII - cuidar da segurança pessoal do Prefeito, e respectivo assessoramento per-tinente em eventos e demais deslocamentos;\nIII - coordenar as ações de segurança, visando reduzir as situações de risco a que possam estar sujeitas as autoridades públicas;\nIV - efetuar a segurança de outras autoridades indicadas pelo Chefe do Execu-tivo Municipal;\nV - efetuar serviço de apoio e fiscalização, na área de segurança, aos eventos de interesse da Prefeitura Municipal;\nVI - assessorar os órgãos municipais quanto às questões relacionadas à segu-rança.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. O vencimento do cargo de Gerente de Segurança será equivalente ao valor do nível da C da estrutura administrativa, nos termos do anexo I da Lei Municipal n.º 3.430, de 14 de dezembro de 2008.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Fica o Chefe do Poder Executivo autorizado a proceder a abertura de crédito adicional especial para cobrir as despesas decorrentes desta lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Esta lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Revogam-se as disposições em contrário.\nCoronel Fabriciano, 02 de fevereiro de 2012.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.699, de 2 de fevereiro de 2012; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2012-03697",
+   "short": "Lei 3697/2012",
+   "title": "Lei nº 3.697, de 2 de fevereiro de 2012",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/2282",
+   "first_law": "lei-2012-03697",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2012-02-02",
+     "source_url": "https://sapl.coronelfabriciano.mg.leg.br/media/sapl/public/normajuridica/2012/2282/lei_3.697_-_contribuicao_apra_o_social_futebol_clube.._doc.pdf",
+     "sha256": "f1295dac1ecba6b5c8946ff8821ad922c2d5b0391512fabcab7a43c9bc5220ba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 3.697, DE 02 DE FEVEREIRO DE 2012 AUTORIZA O MUNICÍPIO DE CORONEL FABRICIA-NO A CONTRIBUIR FINANCEIRAMENTE COM SO-CIAL FUTEBOL CLUBE E DÁ OUTRAS PROVIDÊN-CIAS.\nO Povo de Coronel Fabriciano, por seus representantes na Câmara Municipal de Coronel Fabriciano, APROVA e eu, Prefeito Municipal, SANCIONO a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Poder Executivo Municipal autorizado a repassar contribuição financeira ao Social Futebol Clube, no valor de R$ 100.000,00 (cem mil reais), para o custeio de despesas relativas a sua participação no Módulo B do Campeonato Mineiro, versão 2012.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O repasse da contribuição de que trata o artigo anterior será feito em parcela única, no valor de R$ 100.000,00 (cem mil reais), em fevereiro de 2012.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. O Social Futebol Clube deverá prestar contas relativas ao valor de que trata o artigo anterior nos termos do convênio a ser celebrado, devendo constar da mesma o recibo, notas fiscais e outros documentos que se fizerem necessários.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Para fins de recebimento da contribuição de que trata esta lei, será celebrado convênio onde constarão as responsabilidades do Município e do Social Fu-tebol Clube.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. As despesas decorrentes desta Lei correrão à conta da seguinte do-tação orçamentária, constante do orçamento municipal de 2012: 021202.27.0812 0010.0023.3350. 41.00.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Revogam-se as disposições em contrário.\nCoronel Fabriciano, 02 de fevereiro de 2012.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.697, de 2 de fevereiro de 2012; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2012-03696",
+   "short": "Lei 3696/2012",
+   "title": "Lei nº 3.696, de 2 de fevereiro de 2012",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/2281",
+   "first_law": "lei-2012-03696",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2012-02-02",
+     "source_url": "https://sapl.coronelfabriciano.mg.leg.br/media/sapl/public/normajuridica/2012/2281/lei_3.696_-_pmat_-_bdmg.pdf",
+     "sha256": "777f5cd7cc588e16c256d9edc37e39e67be3b1d27f24926fe5808a5c856e44fd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 3.696, DE 02 DE FEVEREIRO DE 2012 AUTORIZA O MUNICÍPIO DE CORONEL FABRICIANO A CONTRATAR COM O BANCO DE DESENVOLVIMENTO DE MINAS GERAIS S/A - BDMG, OPERAÇÕES DE CRÉ-DITO COM OUTORGA DE GARANTIA E DÁ OUTRAS PROVIDÊNCIAS.\nO Povo de Coronel Fabriciano, por seus representantes na Câmara Municipal de Coronel Fabriciano, APROVA e eu, Prefeito Municipal, SANCIONO a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Executivo do Município de Coronel Fabriciano autori-zado a celebrar com o Banco de Desenvolvimento de Minas Gerais S/A - BDMG, ope-rações de crédito até o montante de R$ 3.917.600,20 (três milhões, novecentos e de-zessete mil, seiscentos reais e vinte centavos), destinadas à Modernização da Adminis-tração Tributária e de Gestão dos Setores Sociais Básicos no âmbito do programa do BNDES denominada BNDES PMAT, cujas condições encontram-se previstas no artigo 2º desta Lei, observada a legislação vigente, em especial as disposições da Lei Com-plementar nº 101 de 04 de maio de 2000.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As operações de crédito de que trata o art. 1º desta Lei subordinar-se-ão às seguintes condições gerais:\nI - a taxa de juros do financiamento é a Taxa de Juros de Longo Prazo (TJLP), calculada pro rata die, acrescida de spread bancário de até 4% (quatro por cento), ao ano, pagáveis inclusive durante o prazo de carência, ao Banco de Desenvolvimento de Minas Gerais S/A - BDMG, a ser definida pelo Banco Nacional de Desenvolvimento Econômico e Social - BNDES.\nII - a dívida será paga em até 96 (noventa e seis) meses, contados a partir da assinatura do contrato, sendo de até 24 (vinte e quatro) meses o prazo de carência com juros pagos trimestralmente, e até 72 (setenta e duas) parcelas de amortização e juros pagos mensalmente.\nIII - a participação do Município, a título de contrapartida, em até 5% (cinco por cento).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Fica o Município autorizado a oferecer a vinculação em garantia das operações de crédito, por todo o tempo de vigência dos contratos de financiamento e até a liquidação total da dívida, sob a forma de Reserva de Meio de Pagamento, das Receitas de Transferências oriundas do Imposto sobre Operações Relativas à Circula-ção de Mercadorias e sobre a Prestação de Serviços de Transporte Interestadual e In-termunicipal e de Comunicação - ICMS e do Fundo de Participação dos Municípios - FPM, em montante necessário e suficiente para a amortização das parcelas do princi-pal e o pagamento dos acessórios da dívida.\nParágrafo Único. As receitas de transferências sobre as quais se autoriza a vinculação em garantia, em caso de sua extinção, serão substituídas pelas receitas que vier a serem estabelecidas constitucionalmente, independentemente de nova autoriza-ção.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O Chefe do Executivo do Município está autorizado a constituir o Ban-co de Desenvolvimento de Minas Gerais S/A - BDMG como seu mandatário, com pode-res irrevogáveis e irretratáveis, para receber junto às fontes pagadoras das receitas de transferências mencionadas no caput do artigo terceiro, os recursos vinculados, po-dendo utilizar esses recursos no pagamento do que lhe for devido por força dos contra-tos a que se refere o artigo primeiro.\nParágrafo Único. Os poderes mencionados se limitam aos casos de inadim-plemento do Município e se restringem às parcelas vencidas e não pagas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Fica o Município autorizado a:\nI - participar e assinar contratos, convênios, aditivos e termos que possibilitem a execução da presente Lei.\nII - aceitar todas as condições estabelecidas pelas normas do BNDES e BDMG, referentes às operações de crédito, vigentes à época da assinatura dos contra-tos de financiamento.\nIII - aceitar o foro da cidade de Belo Horizonte para dirimir quaisquer contro-vérsias decorrentes da execução dos contratos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Os orçamentos municipais consignarão, obrigatoriamente, as dotações necessárias às amortizações e aos pagamentos dos encargos anuais, relativos aos contratos de financiamento a que se refere o artigo primeiro.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Fica o Chefe do Executivo autorizado a abrir créditos especiais desti-nados a fazer face aos pagamentos de obrigações decorrentes das operações de cré-dito ora autorizadas.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Esta Lei entra em vigor na data de sua publicação\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. Revogam-se as disposições em contrário, em especial a Lei n.º 3.428, de 15 de dezembro de 2008.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.696, de 2 de fevereiro de 2012; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2011-03694",
+   "short": "Lei 3694/2011",
+   "title": "Lei nº 3.694, de 21 de dezembro de 2011",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/2414",
+   "first_law": "lei-2011-03694",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2011-12-21",
+     "source_url": "https://sapl.coronelfabriciano.mg.leg.br/media/sapl/public/normajuridica/2011/2414/lei_3694_2011.pdf",
+     "sha256": "c5c4be504fea25a2b5af99d7aa1930fec261f47170df72c020f7ec85e7404576",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 3.694, DE 21 DE DEZEMBRO DE 2011 \"Autoriza o Poder Executivo Municipal a incluir no objeto dos contratos de instalação e manutenção de radares, dispositivo LED, e dá outras providências\" O POVO DO MUNICÍPIO DE CORONEL FABRICIANO, POR SEUS REPRESENTANTES NA CÂMARA MUNICIPAL, APROVA, e eu, Prefeito Municipal, SANCIONO a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Poder Executivo Municipal autorizado a incluir no objeto nos contratos das empresas responsáveis pela instalação e manutenção de radares instalados no Município, a colocação de dispositivo LED - light-emitting diode ou, em português, diodo emissor de luz, informando a localização dos radares.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A presente Lei deverá ser regulamentada pelo Executivo Municipal no prazo de 60 (sessenta) dias a contar de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação,\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Revogam-se as disposições em contrário.\nCoronel Fabriciano, 21 de dezembro de 2011.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.694, de 21 de dezembro de 2011; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
