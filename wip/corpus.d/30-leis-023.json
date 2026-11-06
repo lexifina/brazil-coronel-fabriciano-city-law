@@ -1,0 +1,223 @@
+{
+ "country": {
+  "code": "BR-MG-CORONEL-FABRICIANO",
+  "name": "Coronel Fabriciano",
+  "slug": "brazil-coronel-fabriciano-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Coronel Fabriciano (SAPL)",
+   "email": "sapl@coronelfabriciano.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Coronel Fabriciano, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.coronelfabriciano.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Coronel Fabriciano, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Coronel Fabriciano, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.coronelfabriciano.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "3 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2014-03857": {
+   "label": "Lei nº 3.857, de 13 de janeiro de 2014",
+   "title": "Declara de Utilidade Pública o Instituto Educacional Princípios Osvaldo Aranha.",
+   "kind": "law",
+   "enacted": "2014-01-13",
+   "published": null,
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/1944",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-03793": {
+   "label": "Lei nº 3.793, de 7 de junho de 2013",
+   "title": "\"AUTORIZA O PROGRAMA DE SAÚDE DO HOMEM NO ÂMBITO DO MUNICÍPIO DE CORONEL FABRICIANO E DÁ OUTRAS PROVIDÊNCIAS.\"",
+   "kind": "law",
+   "enacted": "2013-06-07",
+   "published": null,
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/4300",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-03792": {
+   "label": "Lei nº 3.792, de 7 de junho de 2013",
+   "title": "\"Dispõe sobre a expedição de certidões por agentes públicos de saúde do Município, para a defesa de direitos e esclarecimentos de situações e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2013-06-07",
+   "published": null,
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/4299",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2014-03857",
+   "short": "Lei 3857/2014",
+   "title": "Lei nº 3.857, de 13 de janeiro de 2014",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/1944",
+   "first_law": "lei-2014-03857",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-01-13",
+     "source_url": "https://sapl.coronelfabriciano.mg.leg.br/media/sapl/public/normajuridica/2014/1944/lei_3857_2014_-_declara_de_utilidade_publica_o_instituto_educacional_principios_osvaldo_aranha..pdf",
+     "sha256": "6ca3aa848cfc9e13a41454b93530e86a2272e5f1f070b7eaed8c23833efd4125",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.857, DE 13 DE JANEIRO DE 2014 Declara de Utilidade Pública o Instituto Educacional Princípios Osvaldo Aranha.\nO Povo de Coronel Fabriciano, por seus representantes na Câmara Municipal de Coronel Fabriciano, APROVA, e eu, Prefeita Municipal, SANCIONO a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica declarado de Utilidade Pública o Instituto Educacional Princípios Osvaldo Aranha, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Revogam-se as disposições em contrário.\nCoronel Fabriciano, 13 de janeiro de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.857, de 13 de janeiro de 2014; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-03793",
+   "short": "Lei 3793/2013",
+   "title": "Lei nº 3.793, de 7 de junho de 2013",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/4300",
+   "first_law": "lei-2013-03793",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-06-07",
+     "source_url": "https://sapl.coronelfabriciano.mg.leg.br/media/sapl/public/normajuridica/2013/4300/lei_3793_2013_-_autoriza_o_programa_de_saude_do_homem_no_ambito_do_municipio_de_coronel_fabriciano_e_da_outras_providencias..pdf",
+     "sha256": "c9a86eba4c2dc15974e89110eb1e500d49693271f9434df4226a65574abff478",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 3.793, DE 07 DE JUNHO DE 2013.\nAUTORIZA O PROGRAMA DE SAÚDE DO HOMEM NO ÂMBITO DO MUNICÍPIO DE CORONEL FABRICIANO E DÁ OUTRAS PROVIDÊNCIAS.\nO Povo do Município de Coronel Fabriciano, por seus legítimos representantes na Câmara Municipal, APROVA, e eu, Prefeita Municipal, SANCIONO a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica instituído o Programa de Saúde do Homem - PSH, no âmbito do Município de Coronel Fabriciano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Programa de Saúde do Homem - PSH - terá entre seus objetivos:\nI - a sensibilização da população masculina sobre o auto-cuidado em saúde;\nII - divulgar os dados relativos à morbidade e co-morbidade da população masculina, de acordo com as faixas etárias;\nIII - esclarecer sobre os fatores de risco e as medidas de prevenção, proteção e atenção à saúde do homem;\nIV - incentivar a população masculina à realização de exames preventivos, especialmente de pressão arterial, urológicos, teste de esforços, diabetes, hiper e hipotireoidismo, doenças degenerativas, mama e demais outras a serem inseridas pela Secretaria Municipal de Saúde;\nV - orientar a população jovem masculina para uma vida sexual saudável e responsável, a prevenção de acidentes de trânsito e o uso indevido de drogas;\nVI - divulgar as atividades e programas acessíveis à população masculina;\nVII - ampliar a participação dos homens nos grupos de apoio e programas da rede de saúde.\nVIII - priorizar que o atendimento pelo PSH seja realizado por profissionais do sexo masculino, devido ao elevado grau de retração que os homens têm quanto a vários procedimentos ministrados por profissionais do sexo feminino, no tratamento de diversas enfermidades peculiares ao gênero masculino.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3°. Para a execução e manutenção do programa o Poder Executivo Municipal deverá através de seu órgão competente:\nI - promover a capacitação dos profissionais de saúde, especialmente os integrantes do Programa Saúde da Família - PSF;\nII - assegurar a disposição de equipamentos e recursos necessários para a realização dos exames;\nIII - elaborar material educativo e informativo, tais como folhetos, cartilhas, cartazes, etc., para distribuição à população;\nIV - estabelecer ações conjuntas regulares com as demais secretarias, órgãos públicos, movimentos sociais, organizações não governamentais e sociedade civil organizada para implementação do programa;\nV - VETADO.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O Poder Executivo fica autorizado a firmar parcerias com entidades públicas e privadas visando a implantação e desenvolvimento do referido programa.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º.A Chefe do Poder Executivo fica autorizado consignar no Orçamento Municipal do exercício subsequente os recursos necessários à manutenção do programa de que trata esta Lei, os quais serão suportados pelo erário municipal e por recursos geridos pela Secretaria Municipal de Saúde.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. A Chefe do Poder Executivo, no prazo de 90 dias, constituirá uma comissão especial, multiprofissional e intersetorial, para formular a proposta da estrutura do programa e respectiva regulamentação.\nParágrafo único. A comissão especial de que trata o caput deste artigo deverá estabelecer metas para redução dos índices de morbidade e mortalidade masculina.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Esta Lei entra em vigor na data de sua publicação.\nCoronel Fabriciano, 07 de junho de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.793, de 7 de junho de 2013; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-03792",
+   "short": "Lei 3792/2013",
+   "title": "Lei nº 3.792, de 7 de junho de 2013",
+   "url": "https://sapl.coronelfabriciano.mg.leg.br/norma/4299",
+   "first_law": "lei-2013-03792",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-06-07",
+     "source_url": "https://sapl.coronelfabriciano.mg.leg.br/media/sapl/public/normajuridica/2013/4299/lei_3792_2013_-_dispoe_sobre_a_expedicao_de_certidoes_por_agentes_publicos_de_saude_do_municipio_para_a_defesa_de_direitos_e_esclarecimentos_de_situacoes_e_da_outras_providencias.pdf",
+     "sha256": "820b4bbdd698d1256f9ae81a84447ad07966ae9824191b53e121d0b37f6f2cea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 3.792, DE 07 DE JUNHO DE 2013.\nDispõe sobre a expedição de certidões por agentes públicos de saúde do Município, para a defesa de direitos e esclarecimentos de situações e dá outras providências.\nO Povo do Município de Coronel Fabriciano, por seus legítimos representantes na Câmara Municipal, APROVA, e eu, Prefeita Municipal, SANCIONO a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º As certidões para a defesa de direitos e esclarecimentos de situações, relativas à impossibilidade de fornecimento de medicamentos prescritos em receita médica como imprescindíveis para o tratamento de pacientes, requeridas aos órgãos de saúde da administração municipal, deverão ser expedidas em papel timbrado e subscritas pelo responsável sob carimbo que o identifique, no prazo improrrogável de dez dias, contado do registro do pedido no órgão expedidor.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Nos requerimentos que objetivam a obtenção das certidões a que se refere o art. 1º desta Lei, deverão os interessados fazer constar esclarecimentos relativos aos fins e razões do pedido.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os órgãos próprios da rede pública de saúde do Município deverão afixar em local visível, cartaz ou equivalente, informando aos pacientes que o Município de Coronel Fabriciano está obrigado a expedir, mediante requerimento, certidões noticiando a impossibilidade de fornecer determinado medicamento prescrito em receituário médico.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Aos agentes públicos, nas esferas de suas respectivas atribuições, que negarem ou retardarem a expedição das certidões de que trata esta Lei, será promovida a responsabilização administrativa, cível e penal cabível.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Revogam-se as disposições em contrário.\nCoronel Fabriciano, 07 de junho de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.792, de 7 de junho de 2013; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
