@@ -1,0 +1,21 @@
+{
+ "corpus": "br/minas-gerais/coronel-fabriciano/acts",
+ "path": "brazil/minas-gerais/coronel-fabriciano/acts",
+ "acts": 38,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Coronel Fabriciano (SAPL)",
+ "name": "Coronel Fabriciano",
+ "code": "BR-MG-CORONEL-FABRICIANO",
+ "language": "pt",
+ "coverage": "38 acts, 38 dated versions from 2008-05-21 to 2023-05-17; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2008-05-21",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de Coronel Fabriciano (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
